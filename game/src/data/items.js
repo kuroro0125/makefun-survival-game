@@ -1,0 +1,35 @@
+// items.js — The master item table for EMBERFALL: every thing the keeper can
+// carry, burn, eat, wear or swing, declared as plain data. It never holds
+// game state, never mutates anything, and never imports from systems; other
+// modules look items up here by id and read their numbers off the entry.
+export const ITEMS = {
+  firewood:    { id: 'firewood',    name: 'Split Firewood', color: '#8a5a2b', kind: 'fuel',     fuelValue: 25 },
+  branch:      { id: 'branch',      name: 'Pine Branch', color: '#5d7a3a', kind: 'fuel',     fuelValue: 10 },
+  stone:       { id: 'stone',       name: 'River Stone', color: '#8d9299', kind: 'resource' },
+  flint:       { id: 'flint',       name: 'Flint Shard',  color: '#4c4f57', kind: 'resource' },
+  barkfibre:   { id: 'barkfibre',   name: 'Bark Fibre',  color: '#a9805a', kind: 'resource' },
+  pinecone:    { id: 'pinecone',    name: 'Pinecone',  color: '#7a4a21', kind: 'fuel',     fuelValue: 6 },
+  resin:       { id: 'resin',       name: 'Pine Resin',  color: '#d99a2b', kind: 'resource' },
+  winterberry: { id: 'winterberry', name: 'Winter Berries',  color: '#b03060', kind: 'food',     hunger: 8 },
+  frostcap:    { id: 'frostcap',    name: 'Frostcap Mushroom', color: '#9fc6d8', kind: 'food',    hunger: 6, hp: 2 },
+  bitterherb:  { id: 'bitterherb',  name: 'Bitter Herb',  color: '#3f7a4d', kind: 'resource' },
+  wolfmeat:    { id: 'wolfmeat',    name: 'Raw Wolf Meat', color: '#a03a3a', kind: 'food',     hunger: 12, hp: -3 },
+  cookedmeat:  { id: 'cookedmeat',  name: 'Hearth-Roast Meat', color: '#c47a3a', kind: 'food',    hunger: 30, warmth: 5 },
+  frostfish:   { id: 'frostfish',   name: 'Raw Frostfish', color: '#7fb3c8', kind: 'food',     hunger: 10 },
+  cookedfish:  { id: 'cookedfish',  name: 'Ember-Grilled Fish', color: '#d8a860', kind: 'food',  hunger: 26, warmth: 4 },
+  berrysoup:   { id: 'berrysoup',   name: 'Berry Soup', color: '#c04a6a', kind: 'food',     hunger: 22, warmth: 8 },
+  frostcapstew:{ id: 'frostcapstew', name: 'Frostcap Stew', color: '#8aa8b8', kind: 'food',     hunger: 20, warmth: 6 },
+  herbtea:     { id: 'herbtea',     name: 'Bitter Herb Tea', color: '#6a9a5a', kind: 'food',     hunger: 4, warmth: 15 },
+  smokedjerky: { id: 'smokedjerky', name: 'Smoked Jerky', color: '#8a4a2a', kind: 'food',     hunger: 18 },
+  salve:       { id: 'salve',       name: 'Resin Salve',  color: '#e0c060', kind: 'food',     hp: 30 },
+  hidepelt:    { id: 'hidepelt',    name: 'Hide Pelt',  color: '#9a7a52', kind: 'resource' },
+  bone:        { id: 'bone',        name: 'Bone', color: '#e8e0cc', kind: 'resource' },
+  sinewcord:   { id: 'sinewcord',   name: 'Sinew Cord',  color: '#c8b088', kind: 'resource' },
+  charcoal:    { id: 'charcoal',    name: 'Charcoal', color: '#2b2b30', kind: 'fuel',     fuelValue: 40 },
+  plank:       { id: 'plank',       name: 'Sawn Plank',  color: '#b8894d', kind: 'resource' },
+  stoneaxe:    { id: 'stoneaxe',    name: 'Stone Axe', color: '#7a7f87', kind: 'tool',     toolPower: 2 },
+  bonespear:   { id: 'bonespear',   name: 'Bone Spear', color: '#ddd3b8', kind: 'tool',     toolPower: 3 },
+  torch:       { id: 'torch',       name: 'Resin Torch', color: '#e07a2b', kind: 'tool',     toolPower: 1, fuelValue: 15 },
+  furcloak:    { id: 'furcloak',    name: 'Fur Cloak', color: '#8a6a4a', kind: 'gear',     warmth: 12 },
+  snowshoes:   { id: 'snowshoes',   name: 'Snowshoes', color: '#a8845c', kind: 'gear' },
+};
